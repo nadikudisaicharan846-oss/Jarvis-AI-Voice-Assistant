@@ -1,0 +1,9 @@
+.env
+test_gemini.py
+
+__pycache__/
+*.pyc
+dist/
+build/
+*.spec
+memory/*.db
